@@ -1,9 +1,7 @@
-// Second-Wave Absorption Relay entrypoint — the grader runs `node /bot/main.ts`
-// with no arguments, no environment and no network. The vendored SDK
-// shim (this kit's sdk/ts/makefun-bot.ts, byte for byte) feeds the
-// hello/batch/orders/slot stream and collects orders; every trading
-// decision lives in strategy.ts.
-
+// Entrypoint for the pump.fun trading bot, run by the grader as
+// `node main.ts` with no arguments, environment, or network access.
+// The vendored SDK shim streams hello/batch/orders/slot events in,
+// and every trading decision is delegated to strategy.ts.
 import { runBot } from './vendor/makefun-bot.ts';
 import { createStrategy } from './strategy.ts';
 
